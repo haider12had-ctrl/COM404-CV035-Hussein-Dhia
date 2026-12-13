@@ -1,0 +1,4 @@
+experiment,model_type,data_augmentation,trainable_params,best_epoch,val_acc,val_macro_auc,test_accuracy,test_macro_auc,test_macro_f1,auc_CNV,auc_DME,auc_Drusen,auc_Normal
+"BaselineCNN (Scratch, No Aug)",baseline_cnn,False,101412,8,0.89522,0.96821,0.784,0.95744,0.77606,0.97349,0.96576,0.92319,0.96732
+PretrainedResNet18 (No Aug),resnet18,False,11178564,5,0.91008,0.9742,0.747,0.94412,0.72534,0.9688,0.95116,0.89684,0.9597
+PretrainedResNet18 + Augmentation,resnet18,True,11178564,5,0.87694,0.96086,0.759,0.9513,0.73192,0.98079,0.97154,0.89703,0.95582

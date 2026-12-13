@@ -1,7 +1,8 @@
-data/*.npz
+﻿data/*.npz
 __pycache__/
 *.pyc
 .venv/
+venv/
+checkpoints/
 *.pth
 *.pt
-*.ckpt

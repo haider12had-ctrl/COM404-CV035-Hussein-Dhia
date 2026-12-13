@@ -1,0 +1,54 @@
+{
+  "experiment": "Experiment 3: PretrainedResNet18 + Data Augmentation",
+  "model_type": "resnet18",
+  "augment": true,
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 256,
+  "lr": 0.0005,
+  "trainable_params": 11178564,
+  "train_loss": [
+    0.94911,
+    0.61269,
+    0.54639,
+    0.49765,
+    0.46505
+  ],
+  "train_acc": [
+    0.67775,
+    0.80928,
+    0.8312,
+    0.84615,
+    0.85648
+  ],
+  "val_loss": [
+    0.60323,
+    0.56396,
+    0.47181,
+    0.43287,
+    0.40838
+  ],
+  "val_acc": [
+    0.81518,
+    0.84038,
+    0.85801,
+    0.85912,
+    0.87694
+  ],
+  "val_macro_auc": [
+    0.92427,
+    0.93628,
+    0.94888,
+    0.95785,
+    0.96086
+  ],
+  "epoch_seconds": [
+    438.34,
+    436.36,
+    431.46,
+    440.24,
+    444.97
+  ],
+  "best_epoch": 5,
+  "best_val_macro_auc": 0.96086
+}

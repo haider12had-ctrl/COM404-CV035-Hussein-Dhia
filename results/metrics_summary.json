@@ -1,0 +1,191 @@
+{
+  "dataset": "OCTMNIST (MedMNIST v2)",
+  "test_samples": 1000,
+  "classes": [
+    "CNV",
+    "DME",
+    "Drusen",
+    "Normal"
+  ],
+  "best_model_id": "baseline_cnn",
+  "best_model_name": "BaselineCNN (Scratch, No Aug)",
+  "experiments": [
+    {
+      "id": "baseline_cnn",
+      "experiment": "BaselineCNN (Scratch, No Aug)",
+      "short_label": "BaselineCNN (Scratch)",
+      "model_type": "baseline_cnn",
+      "data_augmentation": false,
+      "trainable_params": 101412,
+      "best_epoch": 8,
+      "val_acc": 0.89522,
+      "val_macro_auc": 0.96821,
+      "test_accuracy": 0.784,
+      "test_macro_auc": 0.95744,
+      "test_macro_f1": 0.77606,
+      "per_class_auc": {
+        "CNV": 0.97349,
+        "DME": 0.96576,
+        "Drusen": 0.92319,
+        "Normal": 0.96732
+      },
+      "classification_report": {
+        "CNV": {
+          "precision": 0.6602209944751382,
+          "recall": 0.956,
+          "f1-score": 0.7810457516339869,
+          "support": 250.0
+        },
+        "DME": {
+          "precision": 0.9099099099099099,
+          "recall": 0.808,
+          "f1-score": 0.8559322033898306,
+          "support": 250.0
+        },
+        "Drusen": {
+          "precision": 0.8723404255319149,
+          "recall": 0.492,
+          "f1-score": 0.629156010230179,
+          "support": 250.0
+        },
+        "Normal": {
+          "precision": 0.8,
+          "recall": 0.88,
+          "f1-score": 0.8380952380952381,
+          "support": 250.0
+        },
+        "accuracy": 0.784,
+        "macro avg": {
+          "precision": 0.8106178324792408,
+          "recall": 0.784,
+          "f1-score": 0.7760573008373087,
+          "support": 1000.0
+        },
+        "weighted avg": {
+          "precision": 0.8106178324792408,
+          "recall": 0.784,
+          "f1-score": 0.7760573008373086,
+          "support": 1000.0
+        }
+      }
+    },
+    {
+      "id": "resnet18_no_aug",
+      "experiment": "PretrainedResNet18 (No Aug)",
+      "short_label": "ResNet18 (No Aug)",
+      "model_type": "resnet18",
+      "data_augmentation": false,
+      "trainable_params": 11178564,
+      "best_epoch": 5,
+      "val_acc": 0.91008,
+      "val_macro_auc": 0.9742,
+      "test_accuracy": 0.747,
+      "test_macro_auc": 0.94412,
+      "test_macro_f1": 0.72534,
+      "per_class_auc": {
+        "CNV": 0.9688,
+        "DME": 0.95116,
+        "Drusen": 0.89684,
+        "Normal": 0.9597
+      },
+      "classification_report": {
+        "CNV": {
+          "precision": 0.6415094339622641,
+          "recall": 0.952,
+          "f1-score": 0.7665056360708534,
+          "support": 250.0
+        },
+        "DME": {
+          "precision": 0.8898678414096917,
+          "recall": 0.808,
+          "f1-score": 0.8469601677148847,
+          "support": 250.0
+        },
+        "Drusen": {
+          "precision": 0.8484848484848485,
+          "recall": 0.336,
+          "f1-score": 0.4813753581661891,
+          "support": 250.0
+        },
+        "Normal": {
+          "precision": 0.735973597359736,
+          "recall": 0.892,
+          "f1-score": 0.8065099457504521,
+          "support": 250.0
+        },
+        "accuracy": 0.747,
+        "macro avg": {
+          "precision": 0.7789589303041351,
+          "recall": 0.747,
+          "f1-score": 0.7253377769255949,
+          "support": 1000.0
+        },
+        "weighted avg": {
+          "precision": 0.778958930304135,
+          "recall": 0.747,
+          "f1-score": 0.7253377769255948,
+          "support": 1000.0
+        }
+      }
+    },
+    {
+      "id": "resnet18_aug",
+      "experiment": "PretrainedResNet18 + Augmentation",
+      "short_label": "ResNet18 + Aug",
+      "model_type": "resnet18",
+      "data_augmentation": true,
+      "trainable_params": 11178564,
+      "best_epoch": 5,
+      "val_acc": 0.87694,
+      "val_macro_auc": 0.96086,
+      "test_accuracy": 0.759,
+      "test_macro_auc": 0.9513,
+      "test_macro_f1": 0.73192,
+      "per_class_auc": {
+        "CNV": 0.98079,
+        "DME": 0.97154,
+        "Drusen": 0.89703,
+        "Normal": 0.95582
+      },
+      "classification_report": {
+        "CNV": {
+          "precision": 0.6639344262295082,
+          "recall": 0.972,
+          "f1-score": 0.788961038961039,
+          "support": 250.0
+        },
+        "DME": {
+          "precision": 0.889795918367347,
+          "recall": 0.872,
+          "f1-score": 0.8808080808080808,
+          "support": 250.0
+        },
+        "Drusen": {
+          "precision": 0.8651685393258427,
+          "recall": 0.308,
+          "f1-score": 0.45427728613569324,
+          "support": 250.0
+        },
+        "Normal": {
+          "precision": 0.7366666666666667,
+          "recall": 0.884,
+          "f1-score": 0.8036363636363636,
+          "support": 250.0
+        },
+        "accuracy": 0.759,
+        "macro avg": {
+          "precision": 0.7888913876473411,
+          "recall": 0.7589999999999999,
+          "f1-score": 0.7319206923852942,
+          "support": 1000.0
+        },
+        "weighted avg": {
+          "precision": 0.7888913876473411,
+          "recall": 0.759,
+          "f1-score": 0.7319206923852941,
+          "support": 1000.0
+        }
+      }
+    }
+  ]
+}
